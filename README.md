@@ -4,8 +4,8 @@ Este projeto foi desenvolvido como parte de uma atividade prática em HTML para 
 A proposta foi criar uma página de receita estruturada de forma clara e organizada.
 
  Objetivos:
--Revisar a sintaxe e o uso de listas não ordenadas (<ul>) para ingredientes.
--Revisar a sintaxe e o uso de listas ordenadas (<ol>) para o passo a passo da receita.
+-Revisar a sintaxe e o uso de listas não ordenadas  para ingredientes.
+-Revisar a sintaxe e o uso de listas ordenadas para o passo a passo da receita.
 -Praticar a estruturação de conteúdo em HTML5.
 
 Tecnologias Utilizadas:
